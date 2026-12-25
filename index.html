@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Changeo</title>
+<meta name="theme-color" content="#08130f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Changeo">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <img src="icons/icon.svg" alt="" width="34" height="34">
+    <h1>Changeo</h1>
+    <button id="refresh" aria-label="Actualiser les taux">↻</button>
+  </header>
+
+  <section class="cards">
+    <div class="card" data-side="0">
+      <button class="cur"></button>
+      <output class="val"></output>
+    </div>
+    <button id="swap" aria-label="Inverser les devises">⇅</button>
+    <div class="card" data-side="1">
+      <button class="cur"></button>
+      <output class="val"></output>
+    </div>
+  </section>
+
+  <p id="rate"></p>
+  <p id="status" role="status"></p>
+
+  <section class="favs">
+    <div class="favhead"><h2>En même temps</h2><button id="addfav">+ Ajouter</button></div>
+    <ul id="favlist"></ul>
+  </section>
+
+  <section id="pad" aria-label="Clavier">
+    <button>1</button><button>2</button><button>3</button>
+    <button>4</button><button>5</button><button>6</button>
+    <button>7</button><button>8</button><button>9</button>
+    <button data-k=",">,</button><button>0</button><button data-k="del" aria-label="Effacer (appui long : tout)">⌫</button>
+  </section>
+</main>
+
+<dialog id="picker">
+  <div class="pickhead">
+    <input id="search" type="search" placeholder="Pays, devise ou code (ex. Cambodge)" autocomplete="off">
+    <button id="close">Fermer</button>
+  </div>
+  <ul id="list"></ul>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
