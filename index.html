@@ -51,10 +51,17 @@
 </main>
 
 <dialog id="picker">
+  <div id="tabs" role="tablist">
+    <button role="tab" data-tab="cur">Devises</button>
+    <button role="tab" data-tab="old">Anciennes</button>
+    <button role="tab" data-tab="metal">Métaux</button>
+  </div>
   <div class="pickhead">
     <input id="search" type="search" placeholder="Pays, devise ou code (ex. Cambodge)" autocomplete="off">
     <button id="close">Fermer</button>
   </div>
+  <label id="weight">Poids en grammes <input id="grams" inputmode="decimal" placeholder="ex. 27" autocomplete="off"></label>
+  <p id="note"></p>
   <ul id="list"></ul>
 </dialog>
 <script src="app.js"></script>

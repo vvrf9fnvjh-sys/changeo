@@ -36,11 +36,20 @@ h1{font-size:21px;flex:1;letter-spacing:-.02em}
 #pad button:active{background:var(--line)}
 dialog{color:var(--text);background:var(--bg);border:0;width:100%;max-width:460px;height:100dvh;max-height:100dvh;margin:auto;padding:calc(env(safe-area-inset-top) + 12px) 16px 0}
 dialog[open]{display:flex;flex-direction:column;gap:10px}
-.pickhead{display:flex;gap:10px}
+.pickhead{display:flex;gap:10px;justify-content:flex-end;flex-shrink:0;min-height:44px}
+[hidden]{display:none!important}
+#tabs{display:flex;gap:4px;background:var(--card);border-radius:14px;padding:4px;flex-shrink:0}
+#tabs button{flex:1;min-height:40px;border-radius:11px;font-weight:600;font-size:14px;color:var(--mute)}
+#tabs button[aria-selected=true]{background:var(--accent);color:var(--ink)}
+#weight{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600}
+#grams{width:130px;background:var(--card);border:1.5px solid var(--accent);border-radius:12px;padding:10px 14px;text-align:right;font-size:20px}
+#note{font-size:12px;color:var(--mute)}
+#note:empty{display:none}
+#list em{display:block;font-style:normal;font-size:12px}
 #search{flex:1;min-width:0;background:var(--card);border-radius:12px;padding:11px 14px}
 #close{color:var(--accent)}
 #list{list-style:none;overflow-y:auto;padding-bottom:env(safe-area-inset-bottom)}
 #list button{width:100%;display:flex;gap:12px;align-items:center;text-align:left;min-height:52px;border-bottom:1px solid var(--line)}
-#list b{width:44px}
+#list b{min-width:44px;white-space:nowrap}
 #list span:last-child{color:var(--mute);font-size:14px}
 @media (max-height:700px){.val{font-size:32px}main{gap:6px}}
